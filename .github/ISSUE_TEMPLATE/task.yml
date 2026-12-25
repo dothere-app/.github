@@ -1,0 +1,17 @@
+name: Задача
+description: Работа с результатом и критерием готовности
+labels: ["type:feature"]
+body:
+  - type: textarea
+    id: result
+    attributes:
+      label: Результат
+      description: Что изменится для человека или системы
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Готово, когда
+    validations:
+      required: true

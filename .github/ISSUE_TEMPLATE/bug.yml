@@ -1,0 +1,17 @@
+name: Ошибка
+description: Что-то работает не так
+labels: ["type:bug"]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги
+      description: Где, на каком устройстве, что нажали
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидали и получили
+    validations:
+      required: true
