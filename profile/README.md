@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./icon.png" width="90" height="90" alt="DotHere">
+
 <code>01000100 01000101 01001010 01000001 &nbsp; 01010110 01010101</code>
 
 # Дежавю?
